@@ -45,17 +45,40 @@ Create appropriate DAX measures or calculated columns wherever required for the 
 
 **5. Perform Exploratory Analysis**
 
+Use Power BI visuals to analyze the healthcare data and identify important patterns, such as:
 
+    Count of patients by status
+    Patient admissions and discharges
+    Approved days versus actual stay
+    Patients requiring extensions
+    Insurance-wise patient distribution
+    Authorization status
+    Patients requiring attention or follow-up
 
 **6. Develop an Interactive Dashboard**
+Create an interactive Power BI dashboard using suitable visuals, such as:
 
+    Cards – Total Patients, Admitted Patients, Discharged Patients
+    Bar Charts – Patients by status and insurance
+    Pie/Donut Chart – Authorization and extension status
+    Column Chart – Approved days and patient stay
+    Table – Patient details and cases requiring attention
+    Slicers – Patient status, insurance, authorization, and date
+
+Use slicers and filters to allow users to interact with the dashboard and view specific patient information.
 
 **7. Identify Insights and Recommendations**
+Analyze the dashboard results and identify important findings, such as:
 
-
-
+    Patients with extended stays
+    Patients nearing or exceeding approved days
+    Pending authorization cases
+    Patients requiring follow-up
+    Insurance-wise patient patterns
+Provide suitable recommendations to improve patient tracking, authorization management, and hospital operations.
 
 **Output**
+<img width="1058" height="568" alt="image" src="https://github.com/user-attachments/assets/f6180aec-03fa-4dc7-8c16-47ffbca20f14" />
 
 **Result**
 Thus, the healthcare patient tracking data was successfully analyzed using Power BI, and an interactive dashboard was developed to identify important patient patterns, cases requiring attention, and operational insights for healthcare management.
