@@ -1,4 +1,4 @@
-**Case Study: Healthcare Patient Tracking Analysis using Power BI**
+### Case Study: Healthcare Patient Tracking Analysis using Power BI
 
 ## NAME: HEMALISHA T
 ## REGISTER NUMBER: 212225040123
