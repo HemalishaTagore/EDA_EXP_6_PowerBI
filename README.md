@@ -1,18 +1,18 @@
 ### Case Study: Healthcare Patient Tracking Analysis using Power BI
 
-## NAME: HEMALISHA T
-## REGISTER NUMBER: 212225040123
+### NAME: HEMALISHA T
+### REGISTER NUMBER: 212225040123
 
-**Aim**
+**Aim:**
 
 To analyze a healthcare patient tracking dataset using Power BI, perform data preparation and exploratory analysis, create suitable calculations and visualizations, and develop an interactive dashboard to support patient monitoring and operational decision-making.
 
-**Case Study**
+**Case Study:**
 A healthcare organization maintains patient tracking information such as patient status, admission and discharge dates, approved days, insurance details, authorization information, and extension requirements.
 
 As a data analyst, analyze the given dataset and develop a Power BI dashboard that helps hospital staff understand the current patient situation and identify cases that may require attention.
 
-**Procedure**
+**Procedure:**
 
 **1. Import the Dataset**
 
